@@ -9,13 +9,19 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        HStack {
-            
-            DayForecast(day: "Mon", isRainy: false, high: 70, low: 60)
-            
-            DayForecast(day: "Tue", isRainy: true, high: 60, low: 40)
-            
-            DayForecast(day: "Wed", isRainy: false, high: 95, low: 70)
+        
+        // This is the second challenge asked for in the WeatherForecast app
+        ScrollView(.horizontal) {
+            HStack {
+                
+                DayForecast(day: "Mon", isRainy: false, high: 70, low: 60)
+                
+                DayForecast(day: "Tue", isRainy: true, high: 60, low: 40)
+                
+                DayForecast(day: "Wed", isRainy: false, high: 95, low: 70)
+                
+                DayForecast(day: "Thu", isRainy: false, high: 100, low: 40)
+            }
         }
     }
 }
